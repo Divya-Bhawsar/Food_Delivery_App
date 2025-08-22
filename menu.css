@@ -1,0 +1,13 @@
+header
+{
+    background:black;
+}
+section
+{   
+   margin-top:-20px;
+    background-image:url(images/pimg.jpg);
+    width: 1450px;
+    height:600px;
+    background-color: rgb(187, 196, 205);
+}
+

@@ -1,0 +1,146 @@
+*{
+    margin: 0 0;
+    padding: 0 0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-family: Arial, Helvetica, sans-serif;
+font-size: large;
+}
+
+.wrapper
+{
+    background-color:rgb(249, 250, 251);
+  
+    padding:1%;
+    width: 80%;
+    margin: 0 auto;
+}
+.center
+{
+    text-align: center;
+    
+}
+.clearfix
+{
+    float: none;
+    clear: both;
+}
+/* css for menu */
+.btn-primary
+{
+    background-color: #1e90ff;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-primary:hover{
+    background-color: #3742fa;
+    text-decoration: none;
+}
+.btn-Secondary
+{
+    background-color: #7bed9f;
+    padding: 1%;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-Secondary:hover{
+    background-color: #37fa71;
+    text-decoration: none;
+}
+.btn-danger
+{
+    background-color: #ed7b7b;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+   
+    
+}
+.btn-danger:hover{
+    background-color: #fa3737;
+    text-decoration: none;
+}
+.success
+{
+    color: #2ed573;
+}
+.error
+{
+    color: #ff4757;
+}
+/* css for menu */
+.menu{
+
+    border-bottom: 1px solid grey;
+}
+.menu ul{
+    list-style-type: none;
+}
+
+.menu ul li{
+    display: inline;
+    padding: 1%;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color:#ff6b81;
+}
+.menu ul li a:hover{
+    color: #ff4757;
+}
+/* css for main_content */
+.main_content
+{
+    padding: 3% 0;
+    background-color: #f1f2f6;
+}
+.col-4
+{
+    width:18%;
+    background-color:white;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+}
+
+.tb1-full
+{
+    width: 100%;
+}
+table tr th
+{
+    border-bottom:1px solid black ;
+    padding: 1%;
+    text-align: left;
+}
+table tr td{
+    padding: 1%;
+}
+.tbl-30 td input
+{
+    width:400px;
+  
+}
+.btn-success
+{
+    width: 130px;
+    padding: 0%;
+    text-align: center;
+}
+/* css for login page */
+
+.login
+{
+    width: 400px;
+    height: 300px;
+    background-color: #3742fa;
+}
+/* css for Footer */
+.footer
+{
+    background-color: #ff4757;
+    color:white;
+}

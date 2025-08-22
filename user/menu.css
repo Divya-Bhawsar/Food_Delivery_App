@@ -1,0 +1,21 @@
+header
+{
+    background:black;
+}
+section
+{   
+   margin-top:-20px;
+    background-image:url(images/pimg.jpg);
+    width: 1450px;
+    height:600px;
+    background-color:rgb(2, 184, 33);
+}
+
+.cont{
+    width: 1000px;
+   height:550px;
+    margin:auto;
+    
+    background: #f1f2fc;;
+    padding:2%;
+}
